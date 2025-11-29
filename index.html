@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelila Teklu | Accounting Student & Creative Professional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Gelila<span>Teklu</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#photography">Photography</a></li>
+                    <li><a href="#social-media">Social Media</a></li>
+                   
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <img src="images/pp.jpg" alt="Alex Morgan" class="profile-img">
+            <div class="hero-content">
+                <h1>Gelila Teklu</h1>
+                <p>4th Year Accounting Student | Photographer | Social Media Manager</p>
+                <p>Blending analytical accounting skills with creative visual storytelling to deliver exceptional results for businesses and individuals.</p>
+                <div class="hero-btns">
+                    <a href="#photography" class="btn btn-primary">View My Photography</a>
+                    <a href="resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm a 4th year accounting student with a passion for numbers and creative storytelling. My unique approach combines analytical thinking with visual creativity to help businesses thrive in today's digital landscape.</p>
+                    <p>Currently completing my Bachelor of Commerce in Accounting at University of Business Studies, I've developed a strong foundation in financial analysis, tax preparation, and business strategy. Simultaneously, I've cultivated my photography and social media management skills through real-world projects and client work.</p>
+                    <p>My goal is to bridge the gap between data-driven decision making and compelling visual communication, creating comprehensive solutions for modern businesses.</p>
+                    
+                    <div class="skills-tags">
+                        <span class="skill-tag">Financial Analysis</span>
+                        <span class="skill-tag">QuickBooks</span>
+                        <span class="skill-tag">Tax Preparation</span>
+                        <span class="skill-tag">Portrait Photography</span>
+                        <span class="skill-tag">Social Media Strategy</span>
+                        <span class="skill-tag">Content Creation</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-text">Projects Completed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-text">Happy Clients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3</div>
+                        <div class="stat-text">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-light" id="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Accounting</h3>
+                    <p>Professional financial services to keep your business compliant and financially healthy.</p>
+                    <ul class="service-list">
+                        <li>Bookkeeping & Record Keeping</li>
+                        <li>Financial Analysis & Reporting</li>
+                        <li>Tax Preparation & Planning</li>
+                        <li>QuickBooks Setup & Training</li>
+                        <li>Budgeting & Forecasting</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Creative visual storytelling through professional photography services.</p>
+                    <ul class="service-list">
+                        <li>Portrait & Headshot Photography</li>
+                        <li>Event & Corporate Photography</li>
+                        <li>Product & Commercial Photography</li>
+                        <li>Photo Editing & Retouching</li>
+                        <li>Digital Asset Management</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hashtag"></i>
+                    </div>
+                    <h3>Social Media Management</h3>
+                    <p>Strategic social media solutions to grow your brand and engage your audience.</p>
+                    <ul class="service-list">
+                        <li>Content Strategy & Planning</li>
+                        <li>Platform Management (IG, FB, TikTok)</li>
+                        <li>Analytics & Performance Reporting</li>
+                        <li>Campaign Management</li>
+                        <li>Community Engagement</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photography Portfolio Section -->
+    <section class="section" id="photography">
+        <div class="container">
+            <h2>My Photography</h2>
+            <p class="section-subtitle">Capturing moments that tell stories and evoke emotions</p>
+            
+            <div class="photography-filters">
+                <button class="photo-filter-btn active" data-filter="all">All</button>
+                <button class="photo-filter-btn" data-filter="portrait">Portraits</button>
+                <button class="photo-filter-btn" data-filter="event">Events</button>
+                <button class="photo-filter-btn" data-filter="product">Product</button>
+                <button class="photo-filter-btn" data-filter="nature">Nature</button>
+            </div>
+            
+            <div class="photography-grid">
+                <div class="photo-item" data-category="portrait">
+                    <img src="images/pp.jpg" alt="Portrait Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Corporate Headshots</h3>
+                        <p>Professional portrait series for a tech company</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="portrait">
+                    <img src="images/photo_2025-11-28_22-14-56.jpg" alt="Portrait Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Creative Portraits</h3>
+                        <p>Artistic portrait session in natural light</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="event">
+                    <img src="images/event.jpg" alt="Event Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>meetup Event</h3>
+                        <p>talking good time with freinds</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="event">
+                    <img src="images/event 2.jpg" alt="Wedding Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Wedding Celebration</h3>
+                        <p>Capturing precious moments of a special day</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="product">
+                    <img src="images/product.jpg" alt="Product Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Product Showcase</h3>
+                        <p>Lifestyle product photography for e-commerce</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="product">
+                    <img src="images/fl2.jpg" alt="Product Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Brand Campaign</h3>
+                        <p>Creative product shots for a fashion brand</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="nature">
+                    <img src="images/nature.jpg" alt="Nature Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Landscape</h3>
+                        <p>Capturing the beauty of natural landscapes</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-category="nature">
+                    <img src="images/nature2.jpg" alt="Wildlife Photography" class="photo-img">
+                    <div class="photo-overlay">
+                        <h3>Wildlife</h3>
+                        <p>Documenting animals in their natural habitat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="section section-light" id="social-media">
+        <div class="container">
+            <h2>Social Media Management</h2>
+            <p class="section-subtitle">Creating engaging content and growing communities across platforms</p>
+            
+            <div class="social-platforms">
+                <div class="platform-card">
+                    <div class="platform-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <div class="platform-stats">
+                        <div class="stat">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-text">Followers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">6.5%</div>
+                            <div class="stat-text">Engagement Rate</div>
+                        </div>
+                    </div>
+                    <p>Visual storytelling through curated feeds, stories, and reels that drive brand awareness and engagement.</p>
+                    <div class="platform-examples">
+                        <h4>Recent Campaigns:</h4>
+                        <ul>
+                            <li>#30DayChallenge - Increased engagement by 150%</li>
+                            <li>Product Launch - Reached 50+ accounts</li>
+                            <li>Influencer Collaboration - Gained 20+ followers</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="platform-card">
+                    <div class="platform-icon tiktok">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3>TikTok</h3>
+                    <div class="platform-stats">
+                        <div class="stat">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-text">Followers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100K+</div>
+                            <div class="stat-text">Total Views</div>
+                        </div>
+                    </div>
+                    <p>Creating viral content through trending sounds, challenges, and authentic storytelling that resonates with Gen Z audiences.</p>
+                    <div class="platform-examples">
+                        <h4>Viral Content:</h4>
+                        <ul>
+                           
+                            <li>Day in the Life content - 13K+ likes</li>
+                            <li>Children’s Traditional Attire - 75% completion rate</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="platform-card">
+                    <div class="platform-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Facebook</h3>
+                    <div class="platform-stats">
+                        <div class="stat">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-text">Page Likes</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">25%</div>
+                            <div class="stat-text">Growth MoM</div>
+                        </div>
+                    </div>
+                    <p>Building communities through meaningful interactions, groups, and targeted content that drives conversions and loyalty.</p>
+                    <div class="platform-examples">
+                        <h4>Success Stories:</h4>
+                        <ul>
+                            <li>Community Group - 50+ active members</li>
+                            <li>Lead Generation Ads - 15% conversion rate</li>
+                            <li>Event Promotion - 20+ registrations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="social-content-showcase">
+                <h3>Content Examples</h3>
+                <div class="content-grid">
+                    <div class="content-item">
+                        <div class="content-preview instagram-preview">
+                            <div class="content-header">
+                                <div class="profile-pic"></div>
+                                <div class="profile-info">
+                                    <strong>ClientBrand</strong>
+                                    <span>Sponsored</span>
+                                </div>
+                            </div>
+                            <div class="content-image">
+                                <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Instagram Content">
+                            </div>
+                            <div class="content-stats">
+                                <span><i class="far fa-heart"></i> 2,548</span>
+                                <span><i class="far fa-comment"></i> 189</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="content-item">
+                        <div class="content-preview tiktok-preview">
+                            <div class="video-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1611605698335-8b1569810432?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="TikTok Content">
+                                <div class="play-button"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="content-info">
+                                <p>Day in the life of a accounting student & photographer! 📚📸</p>
+                                <div class="content-stats">
+                                    <span><i class="far fa-heart"></i> 45K</span>
+                                    <span><i class="far fa-comment"></i> 1.2K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="content-item">
+                        <div class="content-preview facebook-preview">
+                            <div class="content-header">
+                                <div class="profile-pic"></div>
+                                <div class="profile-info">
+                                    <strong>Business Page</strong>
+                                    <span>2d ago</span>
+                                </div>
+                            </div>
+                            <div class="content-text">
+                                <p>Excited to share our latest campaign results! Through strategic content planning and community engagement, we've achieved:</p>
+                                <ul>
+                                    <li>📈 150% increase in engagement</li>
+                                    <li>👥 2,000+ new followers</li>
+                                    <li>💬 500+ meaningful conversations</li>
+                                </ul>
+                            </div>
+                            <div class="content-stats">
+                                <span><i class="far fa-thumbs-up"></i> 245</span>
+                                <span><i class="far fa-comment"></i> 42</span>
+                                <span><i class="far fa-share"></i> 18</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+   
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>gelila609@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+251-900814732</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>NIFAS SILK LAFTO,ADDIS-ABEBA,ETHIOPIA</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Availability</h3>
+                            <p>Monday - Friday: 9am - 6pm</p>
+                            <p>Weekends: Project basis</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm" data-emailjs-service="" data-emailjs-template="" data-emailjs-publickey="">
+                        <div class="form-group">
+                            <input type="text" id="contactName" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" name="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="contactService" name="service" class="form-control" required>
+                                <option value="">Select Service</option>
+                                <option value="Accounting Services">Accounting Services</option>
+                                <option value="Photography Services">Photography Services</option>
+                                <option value="Social Media Management">Social Media Management</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" name="message" class="form-control" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Gelila<span>Teklu</span></div>
+                    <p>Blending analytical accounting skills with creative visual storytelling to deliver exceptional results for businesses and individuals.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#photography">Photography</a></li>
+                        <li><a href="#social-media">Social Media</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Me</h3>
+                    <div class="social-buttons">
+                        <a href="https://www.linkedin.com/in/gelila-teklu-0257422ba/" target="_blank" class="social-btn linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                            LinkedIn
+                        </a>
+                        <a href="https://www.instagram.com/kiyu_studios/" target="_blank" class="social-btn instagram">
+                            <i class="fab fa-instagram"></i>
+                            Instagram
+                        </a>
+                        <a href="https://www.tiktok.com/@kiyu_studios" target="_blank" class="social-btn tiktok">
+                            <i class="fab fa-tiktok"></i>
+                            TikTok
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100087886496524" target="_blank" class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Gelila Teklu. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Optional EmailJS SDK (used if you configure form data attributes below) -->
+    <script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
